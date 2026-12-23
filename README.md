@@ -1,4 +1,3 @@
-# 💫 About Me:
 # 👋 Hi, I'm Sriramula Tejasri!<br><br>🚀 Computer Science Engineering student passionate about **Software Development, Artificial Intelligence, and Innovative Technologies**.<br><br>💡 I enjoy transforming ideas into practical solutions, building impactful projects, and exploring technologies that solve real-world challenges.<br><br>🌱 Always learning, building, and growing as a developer.<br><br>**Turning ideas into innovation, one project at a time.** ✨
 
 
